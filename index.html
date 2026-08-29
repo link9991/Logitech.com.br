@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Logitech Future Store — teclados, mouses e microfones premium.">
+  <title>Logitech Future Store</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="noise"></div>
+
+  <header class="topbar">
+    <a href="#" class="logo">
+      <span class="logo-symbol">G</span>
+      <span>LOGITECH<span class="green">.</span></span>
+    </a>
+
+    <nav class="desktop-nav">
+      <a href="#produtos">Produtos</a>
+      <a href="#tecnologias">Tecnologias</a>
+      <a href="#beneficios">Benefícios</a>
+      <a href="#suporte">Suporte</a>
+    </nav>
+
+    <div class="top-actions">
+      <button class="icon-button menu-button" id="menuButton" aria-label="Abrir menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <button class="cart-button" id="cartButton">
+        Carrinho
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <aside class="mobile-menu" id="mobileMenu">
+    <button class="close-button" id="closeMenu">×</button>
+
+    <div class="mobile-brand">
+      <span class="logo-symbol">G</span>
+      <strong>LOGITECH<span class="green">.</span></strong>
+    </div>
+
+    <nav>
+      <a href="#produtos">Produtos</a>
+      <a href="#tecnologias">Tecnologias</a>
+      <a href="#beneficios">Benefícios</a>
+      <a href="#suporte">Suporte</a>
+      <button id="mobileOrdersButton">Meus pedidos</button>
+    </nav>
+
+    <div class="menu-bottom">
+      <span>LOGITECH FUTURE STORE</span>
+      <small>Experiência premium em tecnologia</small>
+    </div>
+  </aside>
+
+  <main>
+
+    <section class="hero container">
+      <div class="hero-content reveal">
+        <span class="eyebrow">Tecnologia para a próxima geração</span>
+
+        <h1>
+          Crie sem<br>
+          <span class="green">limites.</span>
+        </h1>
+
+        <p>
+          Equipamentos Logitech desenvolvidos para profissionais, criadores,
+          gamers e pessoas que exigem precisão em cada detalhe.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#produtos" class="button primary-button">
+            Explorar produtos
+          </a>
+
+          <a href="#tecnologias" class="button secondary-button">
+            Conhecer tecnologias
+          </a>
+        </div>
+
+        <div class="hero-mini-stats">
+          <div>
+            <strong>2026</strong>
+            <span>Nova geração</span>
+          </div>
+
+          <div>
+            <strong>2 anos</strong>
+            <span>Garantia selecionada</span>
+          </div>
+
+          <div>
+            <strong>24h</strong>
+            <span>Despacho rápido</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="visual-ring ring-one"></div>
+        <div class="visual-ring ring-two"></div>
+        <div class="visual-orb">
+          <span>G</span>
+        </div>
+        <div class="floating-label label-one">LIGHTSPEED</div>
+        <div class="floating-label label-two">PRECISION</div>
+        <div class="floating-label label-three">CREATIVE</div>
+      </div>
+    </section>
+
+    <section class="container section reveal" id="produtos">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">Coleção selecionada</span>
+          <h2>Escolha seu próximo nível.</h2>
+        </div>
+
+        <p>
+          Produtos originais para criar, jogar, trabalhar e dominar todos os
+          seus projetos.
+        </p>
+      </div>
+
+      <div class="product-tools">
+        <div class="filters">
+          <button class="filter active" data-filter="todos">Todos</button>
+          <button class="filter" data-filter="teclado">Teclados</button>
+          <button class="filter" data-filter="mouse">Mouses</button>
+          <button class="filter" data-filter="microfone">Microfones</button>
+        </div>
+
+        <div class="search-box">
+          <span>⌕</span>
+          <input type="search" id="searchInput" placeholder="Buscar produto">
+        </div>
+      </div>
+
+      <div class="products-grid" id="productsGrid"></div>
+    </section>
+
+    <section class="container technology-section section reveal" id="tecnologias">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">Tecnologias Logitech</span>
+          <h2>Feito para acompanhar sua evolução.</h2>
+        </div>
+
+        <p>
+          Um ecossistema inteligente para transformar o seu setup em uma
+          estação de alta performance.
+        </p>
+      </div>
+
+      <div class="technology-grid">
+        <article class="technology-card">
+          <span class="tech-number">01</span>
+          <h3>LIGHTSPEED</h3>
+          <p>
+            Conexão sem fio de baixa latência, projetada para entregar resposta
+            rápida e estabilidade profissional.
+          </p>
+        </article>
+
+        <article class="technology-card">
+          <span class="tech-number">02</span>
+          <h3>HERO 2</h3>
+          <p>
+            Sensor de alta precisão com excelente eficiência energética para
+            produtividade e jogos competitivos.
+          </p>
+        </article>
+
+        <article class="technology-card">
+          <span class="tech-number">03</span>
+          <h3>BLUE VO!CE</h3>
+          <p>
+            Processamento de voz, filtros e ajustes para transmissões,
+            reuniões, podcasts e criação de conteúdo.
+          </p>
+        </article>
+
+        <article class="technology-card">
+          <span class="tech-number">04</span>
+          <h3>SMART ACTIONS</h3>
+          <p>
+            Personalize comandos e automatize tarefas usando o software
+            Logitech e seus perfis inteligentes.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="container future-banner reveal">
+      <div>
+        <span class="eyebrow">Seu espaço. Seu controle.</span>
+        <h2>O futuro começa no seu setup.</h2>
+        <p>
+          Monte uma estação que combina design, conforto, precisão e
+          performance para fazer mais todos os dias.
+        </p>
+
+        <a href="#produtos" class="button primary-button">
+          Montar meu setup
+        </a>
+      </div>
+
+      <div class="banner-symbol">G</div>
+    </section>
+
+    <section class="container benefits section reveal" id="beneficios">
+      <div class="benefit">
+        <strong>Compra protegida</strong>
+        <span>Processo de pedido organizado e transparente.</span>
+      </div>
+
+      <div class="benefit">
+        <strong>Pagamento PIX</strong>
+        <span>Pagamento rápido através da chave informada.</span>
+      </div>
+
+      <div class="benefit">
+        <strong>Entrega rastreável</strong>
+        <span>Acompanhe todas as etapas do seu pedido.</span>
+      </div>
+
+      <div class="benefit">
+        <strong>Suporte especializado</strong>
+        <span>Atendimento para ajudar na sua experiência.</span>
+      </div>
+    </section>
+
+  </main>
+
+  <footer id="suporte">
+    <div class="container footer-content">
+      <div>
+        <a href="#" class="logo">
+          <span class="logo-symbol">G</span>
+          <span>LOGITECH<span class="green">.</span></span>
+        </a>
+
+        <p>
+          Performance, design e tecnologia para a próxima geração.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#produtos">Produtos</a>
+        <a href="#tecnologias">Tecnologias</a>
+        <a href="#" id="footerOrdersButton">Meus pedidos</a>
+      </div>
+
+      <div class="footer-copy">
+        © 2026 Logitech Future Store
+      </div>
+    </div>
+  </footer>
+
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="drawer-header">
+      <div>
+        <small>LOGITECH CHECKOUT</small>
+        <h2>Seu carrinho</h2>
+      </div>
+
+      <button class="close-button" id="closeCart">×</button>
+    </div>
+
+    <button class="orders-link" id="ordersButton">
+      Ver meus pedidos →
+    </button>
+
+    <div class="cart-items" id="cartItems"></div>
+
+    <div class="cart-footer">
+      <div class="shipping-line">
+        <span>Frete</span>
+        <strong id="shippingValue">Calculado no checkout</strong>
+      </div>
+
+      <div class="total-line">
+        <span>Total</span>
+        <strong id="cartTotal">R$ 0,00</strong>
+      </div>
+
+      <button class="checkout-button" id="checkoutButton">
+        Finalizar compra
+      </button>
+    </div>
+  </aside>
+
+  <div class="overlay" id="overlay"></div>
+
+  <div class="modal" id="checkoutModal">
+    <div class="modal-card checkout-card">
+      <button class="modal-close" id="closeCheckout">×</button>
+
+      <span class="eyebrow">Checkout seguro</span>
+      <h2>Finalize seu pedido</h2>
+
+      <div class="checkout-total">
+        <span>Total da compra</span>
+        <strong id="checkoutTotal">R$ 0,00</strong>
+      </div>
+
+      <form id="checkoutForm">
+        <div class="form-grid">
+          <input type="text" id="customerName" placeholder="Nome completo" required>
+          <input type="email" id="customerEmail" placeholder="E-mail" required>
+          <input type="tel" id="customerPhone" placeholder="Telefone" required>
+          <input type="text" id="customerCpf" placeholder="CPF ou CNPJ" required>
+        </div>
+
+        <input type="text" id="customerAddress" placeholder="Endereço completo para entrega" required>
+
+        <div class="pix-instructions">
+          <h3>Pagamento via PIX</h3>
+          <p>
+            Copie a chave PIX, pague exatamente o valor indicado e envie o
+            comprovante abaixo.
+          </p>
+
+          <div class="pix-key">
+            <code id="pixKey">
+              f49256fd-5638-44a9-a61c-ff941cc1d935
+            </code>
+
+            <button type="button" class="copy-button" id="copyPix">
+              Copiar
+            </button>
+          </div>
+
+          <div class="pix-amount">
+            Valor exato do PIX
+            <strong id="pixTotal">R$ 0,00</strong>
+          </div>
+        </div>
+
+        <label class="upload-area">
+          <input type="file" id="pixReceipt" accept="image/*,.pdf" required>
+          <span class="upload-icon">↑</span>
+          <strong id="uploadTitle">Enviar comprovante PIX</strong>
+          <small id="uploadDescription">
+            JPG, PNG ou PDF — tamanho máximo de 10 MB
+          </small>
+        </label>
+
+        <div class="receipt-preview" id="receiptPreview"></div>
+
+        <button type="submit" class="checkout-button">
+          Enviar pedido para análise
+        </button>
+      </form>
+
+      <p class="security-note">
+        A entrega deve ser iniciada somente após a confirmação real do
+        pagamento pelo banco ou gateway PIX.
+      </p>
+    </div>
+  </div>
+
+  <div class="modal" id="ordersModal">
+    <div class="modal-card orders-card">
+      <button class="modal-close" id="closeOrders">×</button>
+
+      <span class="eyebrow">Área do cliente</span>
+      <h2>Meus pedidos</h2>
+
+      <div id="ordersList"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
